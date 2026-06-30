@@ -1,0 +1,768 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|e:\\n\u0103m 3\\.net\\quanly_sach\\quanly_sach\\connectionstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\connectionstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\quanlinv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\quanlinv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\quanlinv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\quanlinv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\bansach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\bansach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\bansach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\bansach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\trangchuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\trangchuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\trangchuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\trangchuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\doanhthuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\doanhthuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\mahoamk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\mahoamk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\thongkebaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\thongkebaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\muontraform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\muontraform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\thongkebaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\thongkebaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\muonsachform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\muonsachform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\tonkhoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\tonkhoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\quanlyhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\quanlyhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\quanlyhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\quanlyhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\addacountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\addacountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\chitietphieunhapform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\chitietphieunhapform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\chitietphieunhapform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\chitietphieunhapform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\themphieunhapform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\themphieunhapform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\quanliphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\quanliphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\trasachform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\trasachform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\muonsachform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\muonsachform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\quanlymuontrasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\quanlymuontrasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\sachdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\sachdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\quanlymuontrasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\quanlymuontrasach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\thongtinsachform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\thongtinsachform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\thongtinsachform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\thongtinsachform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\theloaiform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\theloaiform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\addacountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\addacountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\quanlinv.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\quanlinv.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\quanlysach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\quanlysach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\quanliphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\quanliphieunhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\quanlysach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\quanlysach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\khachhang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\khachhang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\tonkhoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\tonkhoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\chitietphieunhapform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\chitietphieunhapform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\quanlyhoadon.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\quanlyhoadon.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\tonkhoform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\tonkhoform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\eventcenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\eventcenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\quanly_sach\\muontraform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A861E2B7-49B9-4BC3-96ED-B56B90120819}|QuanLy_Sach\\QuanLy_Sach.csproj|solutionrelative:quanly_sach\\muontraform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\Program.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\Program.cs",
+              "RelativeToolTip": "QuanLy_Sach\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:23:51.641Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "KhachHang.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\KhachHang.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\KhachHang.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\KhachHang.cs",
+              "RelativeToolTip": "QuanLy_Sach\\KhachHang.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAowNQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:18:07.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConnectionString.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\ConnectionString.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\ConnectionString.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\ConnectionString.cs",
+              "RelativeToolTip": "QuanLy_Sach\\ConnectionString.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T02:56:01.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TrangChuForm.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\TrangChuForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\TrangChuForm.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\TrangChuForm.cs",
+              "RelativeToolTip": "QuanLy_Sach\\TrangChuForm.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAiwK0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T02:35:38.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Database.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\Database.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\Database.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\Database.cs",
+              "RelativeToolTip": "QuanLy_Sach\\Database.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T11:12:38.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuanLiNV.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLiNV.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\QuanLiNV.cs",
+              "ToolTip": "E:\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLiNV.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLiNV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T10:46:43.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuanLiNV.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLiNV.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\QuanLiNV.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLiNV.cs",
+              "RelativeToolTip": "QuanLy_Sach\\QuanLiNV.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAGgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T10:57:09.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "KhachHang.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\KhachHang.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\KhachHang.cs",
+              "ToolTip": "E:\\QuanLy_Sach\\QuanLy_Sach\\KhachHang.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QuanLy_Sach\\QuanLy_Sach\\KhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:18:06.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BanSach.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\BanSach.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\BanSach.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\BanSach.cs",
+              "RelativeToolTip": "QuanLy_Sach\\BanSach.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAnwNYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T02:50:33.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BanSach.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\BanSach.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\BanSach.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\BanSach.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T02:50:30.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MaHoaMK.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\MaHoaMK.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\MaHoaMK.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\MaHoaMK.cs",
+              "RelativeToolTip": "QuanLy_Sach\\MaHoaMK.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:32:34.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TrangChuForm.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\TrangChuForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\TrangChuForm.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\TrangChuForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T02:34:37.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MuonSachForm.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\MuonSachForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\MuonSachForm.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\MuonSachForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:38:32.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\LoginForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\LoginForm.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:11:01.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DoanhThuForm.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\DoanhThuForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\DoanhThuForm.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\DoanhThuForm.cs",
+              "RelativeToolTip": "QuanLy_Sach\\DoanhThuForm.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAAowMYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T05:25:01.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ThongKeBaoCao.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\ThongKeBaoCao.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\ThongKeBaoCao.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\ThongKeBaoCao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:30:44.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MuonTraForm.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\MuonTraForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\MuonTraForm.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\MuonTraForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T05:21:08.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ThongKeBaoCao.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\ThongKeBaoCao.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\ThongKeBaoCao.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\ThongKeBaoCao.cs",
+              "RelativeToolTip": "QuanLy_Sach\\ThongKeBaoCao.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAWwCMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:30:54.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TonKhoForm.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\TonKhoForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\TonKhoForm.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\TonKhoForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:42:58.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "QuanLyHoaDon.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLyHoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\QuanLyHoaDon.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\QuanLyHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T04:05:41.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "QuanLyHoaDon.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLyHoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\QuanLyHoaDon.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLyHoaDon.cs",
+              "RelativeToolTip": "QuanLy_Sach\\QuanLyHoaDon.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAjwKAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T04:05:49.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AddAcountForm.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\AddAcountForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\AddAcountForm.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\AddAcountForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:40:42.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ThemPhieuNhapForm.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\ThemPhieuNhapForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\ThemPhieuNhapForm.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\ThemPhieuNhapForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T02:49:32.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ChiTietPhieuNhapForm.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\ChiTietPhieuNhapForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\ChiTietPhieuNhapForm.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\ChiTietPhieuNhapForm.cs",
+              "RelativeToolTip": "QuanLy_Sach\\ChiTietPhieuNhapForm.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAUwBcBAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T02:49:40.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ChiTietPhieuNhapForm.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\ChiTietPhieuNhapForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\ChiTietPhieuNhapForm.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\ChiTietPhieuNhapForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T02:49:37.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "QuanLiPhieuNhap.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLiPhieuNhap.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\QuanLiPhieuNhap.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\QuanLiPhieuNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T11:06:12.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TraSachForm.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\TraSachForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\TraSachForm.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\TraSachForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:31:52.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MuonSachForm.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\MuonSachForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\MuonSachForm.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\MuonSachForm.cs",
+              "RelativeToolTip": "QuanLy_Sach\\MuonSachForm.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAcwEkBAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T02:40:52.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "QuanLyMuonTraSach.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLyMuonTraSach.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\QuanLyMuonTraSach.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\QuanLyMuonTraSach.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T02:12:06.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "QuanLyMuonTraSach.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLyMuonTraSach.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\QuanLyMuonTraSach.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLyMuonTraSach.cs",
+              "RelativeToolTip": "QuanLy_Sach\\QuanLyMuonTraSach.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAkwGQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T02:12:08.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SachDTO.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\SachDTO.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\SachDTO.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\SachDTO.cs",
+              "RelativeToolTip": "QuanLy_Sach\\SachDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T02:12:33.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ThongTinSachForm.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\ThongTinSachForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\ThongTinSachForm.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\ThongTinSachForm.cs",
+              "RelativeToolTip": "QuanLy_Sach\\ThongTinSachForm.cs",
+              "ViewState": "AgIAAAMBAAAAAAAAAAAwwCMBAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:01:57.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TheLoaiForm.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\TheLoaiForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\TheLoaiForm.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\TheLoaiForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:01:26.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ThongTinSachForm.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\ThongTinSachForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\ThongTinSachForm.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\ThongTinSachForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:01:55.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AddAcountForm.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\AddAcountForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\AddAcountForm.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\AddAcountForm.cs",
+              "RelativeToolTip": "QuanLy_Sach\\AddAcountForm.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAowH8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:40:43.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "QuanLiNV.Designer.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLiNV.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\QuanLiNV.Designer.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLiNV.Designer.cs",
+              "RelativeToolTip": "QuanLy_Sach\\QuanLiNV.Designer.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAIAwwM8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T10:57:14.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "QuanLiPhieuNhap.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLiPhieuNhap.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\QuanLiPhieuNhap.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLiPhieuNhap.cs",
+              "RelativeToolTip": "QuanLy_Sach\\QuanLiPhieuNhap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T11:06:13.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "QuanLySach.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLySach.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\QuanLySach.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLySach.cs",
+              "RelativeToolTip": "QuanLy_Sach\\QuanLySach.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T05:02:24.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "QuanLySach.cs [Design]",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLySach.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\QuanLySach.cs",
+              "ToolTip": "C:\\C\u00F4ng Ngh\u00EA Dot Net\\QuanLy_Sach\\QuanLy_Sach\\QuanLySach.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T05:02:23.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\App.config",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\App.config",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\App.config",
+              "RelativeToolTip": "QuanLy_Sach\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-09T02:50:28.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ChiTietPhieuNhapForm.Designer.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\ChiTietPhieuNhapForm.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\ChiTietPhieuNhapForm.Designer.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\ChiTietPhieuNhapForm.Designer.cs",
+              "RelativeToolTip": "QuanLy_Sach\\ChiTietPhieuNhapForm.Designer.cs",
+              "ViewState": "AgIAAD4CAAAAAAAAAAAvwE8CAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T02:49:48.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "QuanLyHoaDon.Designer.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLyHoaDon.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\QuanLyHoaDon.Designer.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\QuanLyHoaDon.Designer.cs",
+              "RelativeToolTip": "QuanLy_Sach\\QuanLyHoaDon.Designer.cs",
+              "ViewState": "AgIAAAMBAAAAAAAAAADwvxEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T04:06:00.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "TonKhoForm.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\TonKhoForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\TonKhoForm.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\TonKhoForm.cs",
+              "RelativeToolTip": "QuanLy_Sach\\TonKhoForm.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAIwHwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:42:59.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "KhachHang.Designer.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\KhachHang.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\KhachHang.Designer.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\KhachHang.Designer.cs",
+              "RelativeToolTip": "QuanLy_Sach\\KhachHang.Designer.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAABcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:32:33.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "TonKhoForm.Designer.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\TonKhoForm.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\TonKhoForm.Designer.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\TonKhoForm.Designer.cs",
+              "RelativeToolTip": "QuanLy_Sach\\TonKhoForm.Designer.cs",
+              "ViewState": "AgIAAEwBAAAAAAAAAADwv0wBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T03:51:31.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "EventCenter.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\EventCenter.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\EventCenter.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\EventCenter.cs",
+              "RelativeToolTip": "QuanLy_Sach\\EventCenter.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T12:16:06.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "MuonTraForm.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\MuonTraForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\MuonTraForm.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\MuonTraForm.cs",
+              "RelativeToolTip": "QuanLy_Sach\\MuonTraForm.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAowE0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T02:53:59.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\LoginForm.cs",
+              "RelativeDocumentMoniker": "QuanLy_Sach\\LoginForm.cs",
+              "ToolTip": "E:\\N\u0102M 3\\.NET\\QuanLy_Sach\\QuanLy_Sach\\LoginForm.cs",
+              "RelativeToolTip": "QuanLy_Sach\\LoginForm.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAkwHoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:11:02.483Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

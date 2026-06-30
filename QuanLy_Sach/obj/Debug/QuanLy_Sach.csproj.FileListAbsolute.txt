@@ -1,0 +1,543 @@
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\QuanLy_Sach.exe.config
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\QuanLy_Sach.exe
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\QuanLy_Sach.pdb
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Guna.UI2.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Pdf.v25.1.Core.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Pdf.v25.1.Drawing.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Data.Desktop.v25.1.xml
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Data.v25.1.xml
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Drawing.v25.1.xml
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Printing.v25.1.Core.xml
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Sparkline.v25.1.Core.xml
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Utils.v25.1.xml
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.XtraEditors.v25.1.xml
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Pdf.v25.1.Core.xml
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Pdf.v25.1.Drawing.xml
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.csproj.AssemblyReference.cache
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.exe.config
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.AddAcountForm.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.LoginForm.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.NXBForm.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.Properties.Resources.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLySach.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TheLoaiForm.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ThongTinSachForm.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TrangChuForm.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.csproj.GenerateResource.cache
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.csproj.CoreCompileInputs.cache
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_S.EB449E39.Up2Date
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.exe
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.pdb
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.Shared.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.Design.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\EnvDTE.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\x86\SqlServerSpatial170.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\x64\SqlServerSpatial170.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\arm64\SqlServerSpatial170.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\HoaDonReport1.rpt
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\HoaDonReport1.cs
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\QuanLy_Sach.exe.config
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\QuanLy_Sach.exe
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\QuanLy_Sach.pdb
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.Shared.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Data.Desktop.v25.1.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Data.v25.1.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Drawing.v25.1.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Utils.v25.1.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.XtraBars.v25.1.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.XtraEditors.v25.1.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Guna.UI2.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.DLL
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.WinForms.DLL
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Server.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Printing.v25.1.Core.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Sparkline.v25.1.Core.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\EnvDTE.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Pdf.v25.1.Core.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Pdf.v25.1.Drawing.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\stdole.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Data.Desktop.v25.1.xml
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Data.v25.1.xml
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Drawing.v25.1.xml
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Utils.v25.1.xml
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.XtraBars.v25.1.xml
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.XtraEditors.v25.1.xml
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Server.pdb
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Server.xml
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Printing.v25.1.Core.xml
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Sparkline.v25.1.Core.xml
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Pdf.v25.1.Core.xml
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Pdf.v25.1.Drawing.xml
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\de\Microsoft.SqlServer.Types.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\es\Microsoft.SqlServer.Types.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\it\Microsoft.SqlServer.Types.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.csproj.AssemblyReference.cache
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.AddAcountForm.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.BanSach.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ChiTietPhieuNhapForm.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.DoanhThuForm.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.KhachHang.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.LoginForm.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.MuonSachForm.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.MuonTraForm.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.NXBForm.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.Properties.Resources.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLiPhieuNhap.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLyHoaDon.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLyMuonTraSach.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLySach.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TacGiaForm1.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TheLoaiForm.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ThemPhieuNhapForm.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ThongKeBaoCao.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ThongTinSachForm.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TonKhoForm.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TrangChuForm.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TraSachForm.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.XuatHoaDonForm.resources
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.csproj.GenerateResource.cache
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.csproj.CoreCompileInputs.cache
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_S.EB449E39.Up2Date
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.exe
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.pdb
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\x86\SqlServerSpatial170.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\x64\SqlServerSpatial170.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\arm64\SqlServerSpatial170.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\HoaDonReport1.rpt
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\HoaDonReport1.cs
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\QuanLy_Sach.exe.config
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\QuanLy_Sach.exe
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\QuanLy_Sach.pdb
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.Shared.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Guna.UI2.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.DLL
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.WinForms.DLL
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Server.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\EnvDTE.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\stdole.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Server.pdb
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Server.xml
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\de\Microsoft.SqlServer.Types.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\es\Microsoft.SqlServer.Types.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\fr\Microsoft.SqlServer.Types.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\it\Microsoft.SqlServer.Types.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ja\Microsoft.SqlServer.Types.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ko\Microsoft.SqlServer.Types.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\pt\Microsoft.SqlServer.Types.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\ru\Microsoft.SqlServer.Types.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.csproj.AssemblyReference.cache
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.AddAcountForm.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.BanSach.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ChiTietPhieuNhapForm.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.DoanhThuForm.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.KhachHang.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.LoginForm.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.MuonSachForm.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.MuonTraForm.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.NXBForm.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.Properties.Resources.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLiPhieuNhap.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLyHoaDon.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLyMuonTraSach.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLySach.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TacGiaForm1.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TheLoaiForm.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ThemPhieuNhapForm.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ThongKeBaoCao.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ThongTinSachForm.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TonKhoForm.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TrangChuForm.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TraSachForm.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.XuatHoaDonForm.resources
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.csproj.GenerateResource.cache
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.csproj.CoreCompileInputs.cache
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_S.EB449E39.Up2Date
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.exe
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.pdb
+D:\@1st folder\Nam3_Ki1_2025_2026\.Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.exe.config
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.exe.config
+C:\Công Nghê Dot Net\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLiNV.resources
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\x86\SqlServerSpatial170.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\x64\SqlServerSpatial170.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\arm64\SqlServerSpatial170.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\HoaDonReport1.rpt
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\HoaDonReport1.cs
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\QuanLy_Sach.exe.config
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\QuanLy_Sach.exe
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\QuanLy_Sach.pdb
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.Shared.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\Guna.UI2.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.Design.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.DLL
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.WinForms.DLL
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Server.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Printing.v25.1.Core.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Sparkline.v25.1.Core.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\EnvDTE.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Pdf.v25.1.Core.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Pdf.v25.1.Drawing.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Data.Desktop.v25.1.xml
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Data.v25.1.xml
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Drawing.v25.1.xml
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Utils.v25.1.xml
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.XtraBars.v25.1.xml
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.XtraEditors.v25.1.xml
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Server.pdb
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Server.xml
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Printing.v25.1.Core.xml
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Sparkline.v25.1.Core.xml
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Pdf.v25.1.Core.xml
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Pdf.v25.1.Drawing.xml
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\de\Microsoft.SqlServer.Types.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\es\Microsoft.SqlServer.Types.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\fr\Microsoft.SqlServer.Types.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\it\Microsoft.SqlServer.Types.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\ja\Microsoft.SqlServer.Types.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\ko\Microsoft.SqlServer.Types.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\pt\Microsoft.SqlServer.Types.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\ru\Microsoft.SqlServer.Types.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.csproj.AssemblyReference.cache
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.exe.config
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.AddAcountForm.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.BanSach.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ChiTietPhieuNhapForm.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.DoanhThuForm.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.KhachHang.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.LoginForm.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.MuonSachForm.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.MuonTraForm.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.NXBForm.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.Properties.Resources.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLiNV.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLiPhieuNhap.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLyHoaDon.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLyMuonTraSach.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLySach.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TacGiaForm1.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TheLoaiForm.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ThemPhieuNhapForm.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ThongKeBaoCao.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ThongTinSachForm.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TonKhoForm.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TrangChuForm.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TraSachForm.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.XuatHoaDonForm.resources
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.csproj.GenerateResource.cache
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.csproj.CoreCompileInputs.cache
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_S.EB449E39.Up2Date
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.exe
+E:\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.pdb
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\x86\SqlServerSpatial170.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\x64\SqlServerSpatial170.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\arm64\SqlServerSpatial170.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\HoaDonReport1.rpt
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\HoaDonReport1.cs
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Server.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Printing.v25.1.Core.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Sparkline.v25.1.Core.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.XtraBars.v25.1.xml
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Server.pdb
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Server.xml
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\de\Microsoft.SqlServer.Types.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\es\Microsoft.SqlServer.Types.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\fr\Microsoft.SqlServer.Types.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\it\Microsoft.SqlServer.Types.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ja\Microsoft.SqlServer.Types.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ko\Microsoft.SqlServer.Types.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\pt\Microsoft.SqlServer.Types.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ru\Microsoft.SqlServer.Types.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.BanSach.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ChiTietPhieuNhapForm.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.DoanhThuForm.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.KhachHang.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.MuonSachForm.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.MuonTraForm.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLiNV.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLiPhieuNhap.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLyHoaDon.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLyMuonTraSach.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TacGiaForm1.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ThemPhieuNhapForm.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ThongKeBaoCao.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TonKhoForm.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TraSachForm.resources
+E:\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.XuatHoaDonForm.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\x86\SqlServerSpatial170.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\x64\SqlServerSpatial170.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\arm64\SqlServerSpatial170.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\HoaDonReport1.rpt
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\HoaDonReport1.cs
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\QuanLy_Sach.exe.config
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\QuanLy_Sach.exe
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\QuanLy_Sach.pdb
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportSource.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.Shared.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.Windows.Forms.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Guna.UI2.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.Design.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.DLL
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.ReportViewer.WinForms.DLL
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Server.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Printing.v25.1.Core.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Sparkline.v25.1.Core.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\EnvDTE.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Pdf.v25.1.Core.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Pdf.v25.1.Drawing.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Data.Desktop.v25.1.xml
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Data.v25.1.xml
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Drawing.v25.1.xml
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Utils.v25.1.xml
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.XtraBars.v25.1.xml
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.XtraEditors.v25.1.xml
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Server.pdb
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\Microsoft.SqlServer.Server.xml
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Printing.v25.1.Core.xml
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Sparkline.v25.1.Core.xml
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Pdf.v25.1.Core.xml
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\DevExpress.Pdf.v25.1.Drawing.xml
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\de\Microsoft.SqlServer.Types.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\es\Microsoft.SqlServer.Types.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\fr\Microsoft.SqlServer.Types.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\it\Microsoft.SqlServer.Types.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ja\Microsoft.SqlServer.Types.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ko\Microsoft.SqlServer.Types.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\pt\Microsoft.SqlServer.Types.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\ru\Microsoft.SqlServer.Types.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\bin\Debug\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.csproj.AssemblyReference.cache
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.exe.config
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.AddAcountForm.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.BanSach.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ChiTietPhieuNhapForm.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.DoanhThuForm.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.KhachHang.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.LoginForm.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.MuonSachForm.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.MuonTraForm.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.NXBForm.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.Properties.Resources.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLiNV.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLiPhieuNhap.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLyHoaDon.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLyMuonTraSach.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.QuanLySach.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TacGiaForm1.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TheLoaiForm.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ThemPhieuNhapForm.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ThongKeBaoCao.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.ThongTinSachForm.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TonKhoForm.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TrangChuForm.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.TraSachForm.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.XuatHoaDonForm.resources
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.csproj.GenerateResource.cache
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.csproj.CoreCompileInputs.cache
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_S.EB449E39.Up2Date
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.exe
+E:\NĂM 3\.NET\QuanLy_Sach\QuanLy_Sach\obj\Debug\QuanLy_Sach.pdb
